@@ -437,6 +437,10 @@
   // Scroll Reveal Observer
   const revealEls = document.querySelectorAll(".section-reveal");
   function revealVisibleSections() {
+    if (!("IntersectionObserver" in window)) {
+      revealEls.forEach((el) => el.classList.add("visible"));
+      return;
+    }
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -446,7 +450,7 @@
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0, rootMargin: "0px 0px -20px 0px" }
     );
     revealEls.forEach((el) => observer.observe(el));
   }
