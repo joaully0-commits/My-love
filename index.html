@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>أحبكِ في ديسمبر 💌 | إهداء خاص</title>
+  <meta name="description" content="إهداء رومانسي خاص في بداية ديسمبر — ذكرياتنا، صورنا، وحكايتنا معاً." />
+  <meta property="og:title" content="أحبكِ في ديسمبر 💌" />
+  <meta property="og:description" content="إهداء خاص مليء بالذكريات والصور من القلب." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0e0b16" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Snow & Stardust Canvas -->
+  <canvas id="snowCanvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Gradient Orbs -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Gate / Envelope Cover Overlay -->
+  <section id="coverGate" class="cover-gate" aria-label="بداية الإهداء">
+    <div class="cover-card">
+      <div class="wax-seal" aria-hidden="true">
+        <span class="seal-heart">♥</span>
+      </div>
+      <span id="coverBadge" class="cover-badge">١ ديسمبر • إهداء خاص</span>
+      <h1 id="coverTitle" class="cover-title">أحبكِ في ديسمبر</h1>
+      <p id="coverSubtitle" class="cover-subtitle">
+        لأن ديسمبر هو بداية الشتاء… وأنتِ بداية كل شيء جميل في حياتي.
+      </p>
+      <button id="openGiftBtn" class="btn-primary pulse-glow" type="button">
+        <span id="coverBtnText">افتحي الإهداء</span>
+        <span class="btn-icon" aria-hidden="true">💌</span>
+      </button>
+      <p class="cover-hint">يفضّل فتح الصوت لأجواء أجمل 🎶</p>
+    </div>
+  </section>
+
+  <!-- Floating Music Control -->
+  <button id="musicToggle" class="music-fab hidden" type="button" aria-label="تشغيل أو إيقاف الموسيقى">
+    <span class="vinyl-disc" aria-hidden="true">♪</span>
+    <span id="musicLabel" class="music-label">لحن ديسمبر</span>
+  </button>
+
+  <!-- Main Experience -->
+  <main id="mainContent" class="main-content hidden">
+    <!-- Hero Section -->
+    <header class="hero-section section-reveal">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div id="heroEyebrow" class="eyebrow">في بداية هذا الشهر…</div>
+          <h1 class="hero-title">
+            <span id="heroTitleMain">أحبكِ في ديسمبر</span>
+            <span id="heroTitleAccent" class="accent-line">وفي كل شهرٍ يجمعنا</span>
+          </h1>
+          <p id="heroRecipient" class="hero-recipient"></p>
+          <p id="heroLead" class="hero-lead"></p>
+
+          <!-- Optional Live Counter or December Pill -->
+          <div id="dateWidget" class="date-widget"></div>
+
+          <div class="hero-actions">
+            <a href="#december-story" class="btn-primary">
+              <span>ابدئي الرحلة</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a href="#gallery" class="btn-ghost">
+              <span>ألبوم الذكريات (١٢ صورة)</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="polaroid hero-polaroid">
+            <div class="polaroid-tape" aria-hidden="true"></div>
+            <div class="polaroid-frame">
+              <img id="heroFeaturedImg" src="assets/photos/10.jpg" alt="لحظة شتوية دافئة" />
+            </div>
+            <p id="heroFeaturedCaption" class="polaroid-caption">أجمل شتاء… لما إيدي في إيدك</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- TikTok-inspired December Story Carousel -->
+    <section id="december-story" class="story-section section-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">٦ صفحات من القلب</span>
+          <h2 class="section-title">حكايتنا في ديسمبر</h2>
+          <p class="section-desc">اضغطي على البطاقة أو اسحبيها لتقليب الصفحات</p>
+        </div>
+
+        <div class="story-stage">
+          <div id="storyCard" class="story-card" tabindex="0" role="region" aria-label="بطاقات حكاية ديسمبر">
+            <div class="story-card-bg">
+              <img id="storyBgImg" src="assets/photos/10.jpg" alt="" />
+              <div class="story-card-overlay"></div>
+            </div>
+            <div class="story-card-body">
+              <div class="story-top">
+                <span id="storyNumber" class="story-num">٠١ / ٠٦</span>
+                <span id="storyTag" class="story-tag">بداية ديسمبر</span>
+              </div>
+              <blockquote id="storyQuote" class="story-quote"></blockquote>
+              <div class="story-bottom">
+                <span id="storyNote" class="story-note"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="story-controls">
+            <button id="prevStoryBtn" class="story-nav-btn" type="button" aria-label="البطاقة السابقة">
+              <span>→</span>
+              <span>السابق</span>
+            </button>
+            <div id="storyDots" class="story-dots" role="tablist" aria-label="شرائح القصة"></div>
+            <button id="nextStoryBtn" class="story-nav-btn" type="button" aria-label="البطاقة التالية">
+              <span>التالي</span>
+              <span>←</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 Memories Gallery -->
+    <section id="gallery" class="gallery-section section-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">ذكريات لا تُنسى</span>
+          <h2 class="section-title">صورنا اللي بتحكي عنّا</h2>
+          <p class="section-desc">اضغطي على أي صورة لفتحها بالحجم الكامل</p>
+        </div>
+
+        <div id="memoriesGrid" class="memories-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Flip Cards: Reasons I Love You -->
+    <section id="reasons" class="reasons-section section-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">من قلبي ليكِ</span>
+          <h2 class="section-title">حاجات بحبها فيكِ</h2>
+          <p class="section-desc">المسي كل بطاقة عشان تشوفي الرسالة اللي جواها</p>
+        </div>
+
+        <div id="reasonsGrid" class="reasons-grid"></div>
+      </div>
+    </section>
+
+    <!-- December Love Letter -->
+    <section id="letter" class="letter-section section-reveal">
+      <div class="container">
+        <article class="letter-paper">
+          <div class="letter-ornament" aria-hidden="true">❄ ✦ ❄</div>
+          <h2 id="letterTitle" class="letter-title">رسالة لكِ في ديسمبر</h2>
+          <div id="letterBody" class="letter-body"></div>
+          <div class="letter-footer">
+            <span id="letterSignature" class="letter-signature"></span>
+            <span class="letter-heart" aria-hidden="true">♥</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Finale Celebration -->
+    <section class="finale-section section-reveal">
+      <div class="container finale-box">
+        <p class="finale-pre">وصلتِ لآخر صفحة… بس حكايتنا لسه مكملة</p>
+        <button id="finaleBtn" class="btn-primary finale-btn" type="button">
+          <span id="finaleBtnText">اضغطي هنا للمفاجأة ✨</span>
+        </button>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>صُنع بكل حب في ديسمبر ❄️</p>
+    </footer>
+  </main>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="عارض الصور">
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="إغلاق">✕</button>
+    <button id="lightboxPrev" class="lightbox-arrow prev" type="button" aria-label="الصورة السابقة">›</button>
+    <div class="lightbox-stage">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-info">
+        <span id="lightboxTag" class="lightbox-tag"></span>
+        <h3 id="lightboxTitle" class="lightbox-title"></h3>
+        <p id="lightboxCaption" class="lightbox-caption"></p>
+      </div>
+    </div>
+    <button id="lightboxNext" class="lightbox-arrow next" type="button" aria-label="الصورة التالية">‹</button>
+  </div>
+
+  <!-- Finale Surprise Modal -->
+  <div id="surpriseModal" class="surprise-modal hidden" role="dialog" aria-modal="true" aria-label="مفاجأة الإهداء">
+    <div class="surprise-card">
+      <button id="surpriseClose" class="surprise-close" type="button" aria-label="إغلاق">✕</button>
+      <div class="surprise-hearts" aria-hidden="true">💖 ✨ ❄️</div>
+      <h2 id="surpriseTitle" class="surprise-title">وعد ديسمبر 💌</h2>
+      <p id="surpriseMessage" class="surprise-message"></p>
+      <button id="surpriseOk" class="btn-primary" type="button">أحبك ❤️</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
